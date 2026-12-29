@@ -1,0 +1,8 @@
+[Unit]
+Description=Rotate the GNOME wallpaper with wallctl
+Documentation=https://github.com/auxdev2/wallctl
+
+[Service]
+Type=oneshot
+# Adjust --dir to your wallpaper folder.
+ExecStart=%h/.cargo/bin/wallctl --dir %h/Pictures/wallpapers next
